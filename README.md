@@ -56,8 +56,7 @@ pass-skips when the daemon is down or logged out.
 - `charly.yml` — the `tailscale-up:` candy entity (the `require:` on
   `layer-tailscale`, the deploy `run:` task, the runtime `check:` probes) and the
   embedded `tailscale-up-skill:` skill entity.
-- `CHANGELOG/` — per-CalVer release history.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
